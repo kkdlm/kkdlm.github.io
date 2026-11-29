@@ -1,0 +1,16 @@
+{
+  "name": "一点通 · 书库",
+  "short_name": "一点通",
+  "description": "法硕一点通、法制史一点通、考研英语大作文，一个入口全在里面",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F1E7",
+  "theme_color": "#F4F1E7",
+  "icons": [
+    { "src": "/yidiantong/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/yidiantong/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/yidiantong/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
